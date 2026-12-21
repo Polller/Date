@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#fff7f5">
+    <title>Private date dashboard</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="page-glow page-glow--one" aria-hidden="true"></div>
+    <div class="page-glow page-glow--two" aria-hidden="true"></div>
+    <main class="invitation admin-shell">
+      <header class="topline">
+        <span class="topline__sparkle" aria-hidden="true">✦</span>
+        <span>A little date dashboard</span>
+        <span class="topline__sparkle" aria-hidden="true">✦</span>
+      </header>
+
+      <section class="question-card flow-card admin-card">
+        <span class="question-card__eyebrow">private admin page</span>
+        <div class="heart-divider" aria-hidden="true"><span>♡</span></div>
+        <h1>Date response</h1>
+        <p class="question-card__note">Sign in to see the day she picked.</p>
+
+        <div id="admin-login-view">
+          <form class="admin-form" id="admin-login-form">
+            <label for="admin-password">Admin password</label>
+            <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+            <button class="action-button" id="admin-login-button" type="submit">Sign in</button>
+          </form>
+          <p class="form-error" id="admin-login-error" role="alert" hidden></p>
+        </div>
+
+        <div id="admin-dashboard" hidden>
+          <div class="admin-response" id="no-response" hidden>
+            <p class="admin-response__date">No date picked yet</p>
+            <p class="admin-help">Her confirmed date will show up here.</p>
+          </div>
+          <div class="admin-response" id="saved-response" hidden>
+            <p class="question-card__eyebrow">her confirmed date</p>
+            <p class="admin-response__date" id="admin-selected-date"></p>
+            <p class="admin-response__time">Confirmed <time id="admin-responded-at"></time></p>
+          </div>
+          <p class="form-error" id="admin-dashboard-error" role="alert" hidden></p>
+          <p class="admin-help">This page checks for updates automatically every 15 seconds.</p>
+          <div class="admin-actions">
+            <button class="action-button" id="refresh-responses" type="button">Refresh</button>
+            <button class="text-button" id="admin-logout" type="button">Sign out</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer"><a href="/" class="text-button">Back to the invitation</a></footer>
+    </main>
+    <script src="/admin.js" defer></script>
+  </body>
+</html>

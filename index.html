@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff7f5">
+    <meta name="description" content="A little question, just for you.">
+    <title>A little question for you ♡</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-glow page-glow--one" aria-hidden="true"></div>
+    <div class="page-glow page-glow--two" aria-hidden="true"></div>
+    <div class="floating-heart floating-heart--one" aria-hidden="true">♡</div>
+    <div class="floating-heart floating-heart--two" aria-hidden="true">♥</div>
+    <div class="floating-heart floating-heart--three" aria-hidden="true">♡</div>
+    <div class="floating-heart floating-heart--four" aria-hidden="true">♥</div>
+
+    <main class="invitation">
+      <header class="topline">
+        <span class="topline__sparkle" aria-hidden="true">✦</span>
+        <span>A tiny question for my favorite person</span>
+        <span class="topline__sparkle" aria-hidden="true">✦</span>
+      </header>
+
+      <section class="photo-strip" aria-label="Our favorite memories">
+        <figure class="photo-card photo-card--left">
+          <div class="photo-frame photo-frame--peach">
+            <img class="photo-image" src="assets/1.jpg" alt="A favorite photo in a blue plush hat">
+          </div>
+          <figcaption>my happy place</figcaption>
+        </figure>
+        <figure class="photo-card photo-card--middle">
+          <div class="photo-frame photo-frame--lilac">
+            <img class="photo-image" src="assets/2.jpg" alt="A night out together">
+          </div>
+          <figcaption>you + me</figcaption>
+        </figure>
+        <figure class="photo-card photo-card--right">
+          <div class="photo-frame photo-frame--yellow">
+            <img class="photo-image" src="assets/3.jpg" alt="A smiling portrait">
+          </div>
+          <figcaption>my favorite smile</figcaption>
+        </figure>
+      </section>
+
+      <section class="question-card" id="question-step">
+        <span class="question-card__eyebrow">one very important question...</span>
+        <div class="heart-divider" aria-hidden="true"><span>♡</span></div>
+        <h1>Will you go on a<br class="desktop-break"> date with me?</h1>
+        <p class="question-card__note">Just you, me, and a lovely little date ✨</p>
+
+        <div class="choices" id="choices">
+          <button class="choice choice--yes" id="yes-button" type="button">Yes! <span aria-hidden="true">♡</span></button>
+          <button class="choice choice--no" id="no-button" type="button">No</button>
+        </div>
+        <p class="hint" id="hint" aria-live="polite">Psst... one of these buttons is a little shy</p>
+      </section>
+
+      <section class="question-card flow-card" id="location-step" aria-labelledby="location-title" hidden>
+        <span class="question-card__eyebrow">our little date plan</span>
+        <div class="heart-divider" aria-hidden="true"><span>♡</span></div>
+        <h1 id="location-title" tabindex="-1">A cozy dinner date</h1>
+        <p class="question-card__note">Here’s the spot I have in mind ✨</p>
+
+        <div class="location-gallery" aria-label="Restaurant photos">
+          <figure>
+            <img src="assets/venue-entrance.jpg" alt="The restaurant entrance and sign">
+            <figcaption>our dinner spot</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/venue-dining.jpg" alt="Inside the restaurant dining room">
+            <figcaption>a cozy dinner inside</figcaption>
+          </figure>
+        </div>
+
+        <div class="location-details">
+          <!-- Edit this example name and address in index.html before sharing. -->
+          <h2 class="location-details__name">Sheraf Samgyupsal</h2>
+          <p class="location-details__address">96 F. Ramos St, Cebu City, 6000 Cebu</p>
+          <p class="location-details__note">Pinaka lami ni na samgyup</p>
+        </div>
+
+        <div class="step-actions">
+          <button class="action-button" id="location-next" type="button">Pick a date <span aria-hidden="true">→</span></button>
+          <button class="text-button" id="back-to-question" type="button">← Back to the question</button>
+        </div>
+      </section>
+
+      <section class="question-card flow-card" id="date-step" aria-labelledby="date-title" hidden>
+        <span class="question-card__eyebrow">choose a day that works for you</span>
+        <div class="heart-divider" aria-hidden="true"><span>♡</span></div>
+        <h1 id="date-title" tabindex="-1">When are you free?</h1>
+        <p class="question-card__note">Pick whichever day feels best for you 💗</p>
+
+        <fieldset class="date-picker">
+          <legend class="date-picker__legend">Available dates</legend>
+          <div class="date-month">
+            <h2 class="date-picker__month">December 2026</h2>
+            <div class="date-options">
+              <label class="date-option">
+                <input type="radio" name="date-choice" value="2026-12-26" data-display="Saturday, December 26, 2026">
+                <span class="date-option__content"><span class="date-option__day">Saturday</span><span class="date-option__date">December 26</span></span>
+              </label>
+              <label class="date-option">
+                <input type="radio" name="date-choice" value="2026-12-27" data-display="Sunday, December 27, 2026">
+                <span class="date-option__content"><span class="date-option__day">Sunday</span><span class="date-option__date">December 27</span></span>
+              </label>
+              <label class="date-option">
+                <input type="radio" name="date-choice" value="2026-12-28" data-display="Monday, December 28, 2026">
+                <span class="date-option__content"><span class="date-option__day">Monday</span><span class="date-option__date">December 28</span></span>
+              </label>
+              <label class="date-option">
+                <input type="radio" name="date-choice" value="2026-12-29" data-display="Tuesday, December 29, 2026">
+                <span class="date-option__content"><span class="date-option__day">Tuesday</span><span class="date-option__date">December 29</span></span>
+              </label>
+              <label class="date-option">
+                <input type="radio" name="date-choice" value="2026-12-30" data-display="Wednesday, December 30, 2026">
+                <span class="date-option__content"><span class="date-option__day">Wednesday</span><span class="date-option__date">December 30</span></span>
+              </label>
+            </div>
+          </div>
+          <div class="date-month">
+            <h2 class="date-picker__month">January 2027</h2>
+            <div class="date-options">
+              <label class="date-option">
+                <input type="radio" name="date-choice" value="2027-01-01" data-display="Friday, January 1, 2027">
+                <span class="date-option__content"><span class="date-option__day">Friday</span><span class="date-option__date">January 1</span></span>
+              </label>
+              <label class="date-option">
+                <input type="radio" name="date-choice" value="2027-01-02" data-display="Saturday, January 2, 2027">
+                <span class="date-option__content"><span class="date-option__day">Saturday</span><span class="date-option__date">January 2</span></span>
+              </label>
+              <label class="date-option">
+                <input type="radio" name="date-choice" value="2027-01-03" data-display="Sunday, January 3, 2027">
+                <span class="date-option__content"><span class="date-option__day">Sunday</span><span class="date-option__date">January 3</span></span>
+              </label>
+              <label class="date-option">
+                <input type="radio" name="date-choice" value="2027-01-04" data-display="Monday, January 4, 2027">
+                <span class="date-option__content"><span class="date-option__day">Monday</span><span class="date-option__date">January 4</span></span>
+              </label>
+              <label class="date-option">
+                <input type="radio" name="date-choice" value="2027-01-05" data-display="Tuesday, January 5, 2027">
+                <span class="date-option__content"><span class="date-option__day">Tuesday</span><span class="date-option__date">January 5</span></span>
+              </label>
+            </div>
+          </div>
+        </fieldset>
+
+        <p class="form-error" id="date-submit-error" role="alert" hidden></p>
+        <div class="step-actions">
+          <button class="action-button" id="confirm-date" type="button" disabled>Confirm this day <span aria-hidden="true">♡</span></button>
+          <button class="text-button" id="back-to-location" type="button">← Back to the location</button>
+        </div>
+
+        <div class="date-confirmation" id="date-confirmation" role="status" hidden>
+          <span class="success-message__heart" aria-hidden="true">♥</span>
+          <h2 id="date-confirmation-title" tabindex="-1">It’s a date!</h2>
+          <p>You picked <strong id="chosen-date"></strong>.</p>
+          <p class="date-confirmation__note">Show me your pick so we can plan the rest together 💕</p>
+        </div>
+        <button class="text-button" id="change-date" type="button" hidden>Choose a different day</button>
+      </section>
+
+      <footer class="footer">made with all my love <span aria-hidden="true">♥</span></footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
